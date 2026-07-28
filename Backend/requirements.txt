@@ -1,0 +1,10 @@
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+passlib==1.7.4
+fastapi[all]
+argon2-cffi
+pywebpush
+apscheduler
+anyio>=3.4,<5
